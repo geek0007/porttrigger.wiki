@@ -10,9 +10,10 @@ This assume
 
 Usage:
 
-"nice --20 porttrigger trig_rule_no trigger_port fwd_port"
-Example (port): porttrigger 1 6565 8585"
-Example (port range): porttrigger 2 6565-6570 8585-8590"
-Example (port range): porttrigger 2 6565-6570 8585"
-Example (port range): porttrigger 2 6565  8585-8590"
+* nice --20 porttrigger trig_rule_no trigger_port fwd_port
+* Example (port): porttrigger 1 6565 8585
+* Example (port range): porttrigger 2 6565-6570 8585-8590
+* Example (port range): porttrigger 3 6565-6570 8585
+* Example (port range): porttrigger 4 6565  8585-8590
 
+Trigger rule number has to be unique number amount all port trigger setup.
